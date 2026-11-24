@@ -1,0 +1,24 @@
+{
+  "name": "bistro-savoare-react",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Aplicație didactică React + Vite + React Router pentru prezentarea unui restaurant",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8"
+  }
+}

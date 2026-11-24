@@ -1,0 +1,220 @@
+{
+  "restaurantName": "Bistro Savoare",
+  "currency": "RON",
+  "categories": [
+    {
+      "id": "aperitive",
+      "name": "Aperitive",
+      "description": "Începuturi ușoare, pregătite din ingrediente proaspete de sezon.",
+      "items": [
+        {
+          "id": "ap-1",
+          "name": "Brie copt cu dulceață de măcriș",
+          "description": "Brânză Brie cremoasă coaptă la cuptor, servită cu dulceață artizanală de măcriș și pâine cu maia prăjită.",
+          "price": 38,
+          "weight": "220 g",
+          "image": "https://www.themealdb.com/images/media/meals/fg7d641784666908.jpg",
+          "featured": true,
+          "tags": [
+            "Vegetarian",
+            "Recomandat"
+          ],
+          "allergens": [
+            "Lactate",
+            "Gluten"
+          ]
+        },
+        {
+          "id": "ap-2",
+          "name": "Supă cremă rece Ajo Blanco",
+          "description": "Supă tradițională spaniolă cu migdale, usturoi copt, ulei de măsline extravirgin și struguri albi.",
+          "price": 29,
+          "weight": "300 ml",
+          "image": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg",
+          "featured": false,
+          "tags": [
+            "Vegan",
+            "Fără gluten"
+          ],
+          "allergens": [
+            "Fructe cu coajă lemnoasă"
+          ]
+        },
+        {
+          "id": "ap-3",
+          "name": "Supă de fasole neagră cu lime",
+          "description": "Supă densă și aromată de fasole neagră, condimentată cu chimion, coriandru proaspăt și felii de lime.",
+          "price": 31,
+          "weight": "330 ml",
+          "image": "https://www.themealdb.com/images/media/meals/x0mreq1784577446.jpg",
+          "featured": false,
+          "tags": [
+            "Vegan"
+          ],
+          "allergens": []
+        }
+      ]
+    },
+    {
+      "id": "fel-principal",
+      "name": "Fel principal",
+      "description": "Preparate consistente gătite lent, cu arome autentice și garnituri echilibrate.",
+      "items": [
+        {
+          "id": "fp-1",
+          "name": "Chifteluțe algeriene Kefta în sos de roșii",
+          "description": "Carne de vită aromată cu ierburi mediteraneene, gătită în sos bogat de roșii coapte și servită cu lipie caldă.",
+          "price": 58,
+          "weight": "380 g",
+          "image": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
+          "featured": true,
+          "tags": [
+            "Recomandat"
+          ],
+          "allergens": [
+            "Gluten"
+          ]
+        },
+        {
+          "id": "fp-2",
+          "name": "Curry cambodgian de pește Amok Trey",
+          "description": "File de pește alb gătit delicat în lapte de cocos, lemongrass și pastă de curry galben, alături de orez basmati.",
+          "price": 66,
+          "weight": "360 g",
+          "image": "https://www.themealdb.com/images/media/meals/diuub11782687570.jpg",
+          "featured": true,
+          "tags": [
+            "Fără gluten",
+            "Pește"
+          ],
+          "allergens": [
+            "Pește"
+          ]
+        },
+        {
+          "id": "fp-3",
+          "name": "Arepa Pabellón cu vită fragedă",
+          "description": "Turtițe crocante din făină de porumb umplute cu vită mărunțită, fasole neagră și brânză maturată.",
+          "price": 54,
+          "weight": "350 g",
+          "image": "https://www.themealdb.com/images/media/meals/13fg4j1764441982.jpg",
+          "featured": false,
+          "tags": [
+            "Fără gluten"
+          ],
+          "allergens": [
+            "Lactate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deserturi",
+      "name": "Deserturi",
+      "description": "Deserturi de casă, perfecte alături de o cafea de specialitate.",
+      "items": [
+        {
+          "id": "ds-1",
+          "name": "Biscuiți Alfajores cu dulce de leche",
+          "description": "Biscuiți fragezi cu unt și amidon de porumb, uniți prin cremă fină de caramel și tăvăliți prin fulgi de cocos.",
+          "price": 26,
+          "weight": "160 g",
+          "image": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg",
+          "featured": false,
+          "tags": [
+            "Vegetarian",
+            "Recomandat"
+          ],
+          "allergens": [
+            "Gluten",
+            "Lactate",
+            "Ouă"
+          ]
+        },
+        {
+          "id": "ds-2",
+          "name": "Gogoși daneze Æbleskiver cu cardamom",
+          "description": "Sfere pufoase de aluat aromatizat cu cardamom și coajă de lămâie, pudrate cu zahăr și servite cu gem de fructe de pădure.",
+          "price": 28,
+          "weight": "200 g",
+          "image": "https://www.themealdb.com/images/media/meals/wkhg581762773124.jpg",
+          "featured": false,
+          "tags": [
+            "Vegetarian"
+          ],
+          "allergens": [
+            "Gluten",
+            "Lactate",
+            "Ouă"
+          ]
+        },
+        {
+          "id": "ds-3",
+          "name": "Biscuiți crocanți cu ovăz și miere",
+          "description": "Rețetă clasică cu fulgi de ovăz copți, unt brun, miere polifloră și fulgi de cocos.",
+          "price": 22,
+          "weight": "150 g",
+          "image": "https://www.themealdb.com/images/media/meals/q47rkb1762324620.jpg",
+          "featured": false,
+          "tags": [
+            "Vegetarian"
+          ],
+          "allergens": [
+            "Gluten",
+            "Lactate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bauturi",
+      "name": "Băuturi",
+      "description": "Răcoritoare artizanale, sucuri presate la rece și mocktailuri fără alcool.",
+      "items": [
+        {
+          "id": "bt-1",
+          "name": "Mocktail Afterglow cu portocală și rodie",
+          "description": "Amestec răcoritor din suc proaspăt de portocale, ananas și sirop natural de rodie, servit cu gheață zdrobită.",
+          "price": 24,
+          "weight": "350 ml",
+          "image": "https://www.thecocktaildb.com/images/media/drink/vuquyv1468876052.jpg",
+          "featured": false,
+          "tags": [
+            "Fără alcool",
+            "Vegan"
+          ],
+          "allergens": []
+        },
+        {
+          "id": "bt-2",
+          "name": "Alice Cocktail tropical cremos",
+          "description": "Combinație catifelată de suc de portocale, ananas, sirop de rodie și frișcă lichidă ușor bătută.",
+          "price": 26,
+          "weight": "300 ml",
+          "image": "https://www.thecocktaildb.com/images/media/drink/qyqtpv1468876144.jpg",
+          "featured": false,
+          "tags": [
+            "Fără alcool"
+          ],
+          "allergens": [
+            "Lactate"
+          ]
+        },
+        {
+          "id": "bt-3",
+          "name": "Aloha Fruit Punch",
+          "description": "Infuzie rece de portocale, ananas, lămâie verde și mentă proaspătă din grădină.",
+          "price": 23,
+          "weight": "400 ml",
+          "image": "https://www.thecocktaildb.com/images/media/drink/wsyvrt1468876267.jpg",
+          "featured": false,
+          "tags": [
+            "Fără alcool",
+            "Vegan"
+          ],
+          "allergens": []
+        }
+      ]
+    }
+  ]
+}
