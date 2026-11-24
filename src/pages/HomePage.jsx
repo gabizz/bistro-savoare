@@ -20,7 +20,7 @@ export default function HomePage() {
         <div className="container hero-grid">
           <div>
             <span className="hero-eyebrow">Bucătărie de sezon • București</span>
-            <h1>Gusturi autentice, gătite cu răbdare și pasiune</h1>
+            <h1>Savori autentice, gătite cu răbdare și pasiune</h1>
             <p className="section-subtitle">
               La Bistro Savoare combinăm ingredientele locale proaspete cu tehnici culinare moderne.
               Descoperă meniul nostru de sezon sau citește poveștile din jurnalul bucătarului.
