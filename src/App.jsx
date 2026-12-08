@@ -1,8 +1,8 @@
 // Importăm componentele principale din react-router-dom:
-// - BrowserRouter: activează rutarea bazată pe URL-ul real din browser (History API).
+// - HashRouter: activează rutarea bazată pe hash-ul din URL (ex: /#/meniu), permițând refresh și acces direct pe găzduire statică.
 // - Routes: containerul care alege prima rută potrivită cu URL-ul curent.
 // - Route: asociază o cale URL (path) cu o componentă React (element).
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Route, Routes } from 'react-router-dom';
 
 // Layout-ul comun (Navbar + zonă dinamică <Outlet /> + Footer)
 import Layout from './components/Layout';
@@ -23,7 +23,7 @@ import NotFoundPage from './pages/NotFoundPage';
  */
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route element={<Layout />}>
           {/* "index" înseamnă ruta implicită a părintelui, adică "/" */}
@@ -43,6 +43,6 @@ export default function App() {
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
